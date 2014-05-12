@@ -1,3 +1,9 @@
+alsa-lib (1.0.28-1~linaro1) utopic; urgency=medium
+
+  * Add HDMI UCM profile for IFC6410
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Fri, 03 Oct 2014 15:07:22 +0000
+
 alsa-lib (1.0.28-1) unstable; urgency=medium
 
   [ Luke Yelavich ]
