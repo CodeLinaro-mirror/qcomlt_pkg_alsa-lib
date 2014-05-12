@@ -1,3 +1,9 @@
+alsa-lib (1.0.27.2-3ubuntu7+linaro1) trusty; urgency=medium
+
+  * Add HDMI UCM profile for IFC6410
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Mon, 12 May 2014 13:30:16 +0000
+
 alsa-lib (1.0.27.2-3ubuntu7) trusty; urgency=medium
 
   * 0001-Add-UCM-configuration-for-Nexus-4-Mako.patch: only setting up

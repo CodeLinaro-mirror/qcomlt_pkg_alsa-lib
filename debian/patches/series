@@ -7,3 +7,4 @@ add-tegra-alc5632.patch
 0004-Add-UCM-config-files-for-Nexus-10.patch
 Fix-access-of-freed-memory-in-namehints.patch
 0005-Add-UCM-config-files-for-Nexus-5.patch
+0006-Add-UCM-config-for-IFC6410-HDMI.patch
