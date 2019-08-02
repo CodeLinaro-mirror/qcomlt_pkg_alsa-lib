@@ -5,3 +5,6 @@
 #0005-Add-UCM-config-files-for-Nexus-5.patch
 0006-Enabled-extended-namehints-in-alsa.conf.patch
 0007-Add-a-configuration-for-tegra-alc5632-based-cards.patch
+0001-conf-ucm-Add-ucm-files-for-DB820c-board.patch
+0002-ucm-Add-ucm-files-for-DB845c-HDMI-audio.patch
+0003-ucm-Add-ucm-files-for-DB845c-analog-audio.patch

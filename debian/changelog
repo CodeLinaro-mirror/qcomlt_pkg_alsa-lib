@@ -1,3 +1,9 @@
+alsa-lib (1.1.8-1+linaro1) unstable; urgency=medium
+
+  * Add UCM patches for DB{820,845}c 
+
+ -- Aníbal Limón <anibal.limon@linaro.org>  Thu, 01 Aug 2019 21:02:41 -0500
+
 alsa-lib (1.1.8-1) unstable; urgency=medium
 
   * New upstream release.
