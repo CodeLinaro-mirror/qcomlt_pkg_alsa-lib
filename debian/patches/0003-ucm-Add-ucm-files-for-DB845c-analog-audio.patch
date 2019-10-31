@@ -1,7 +1,7 @@
-From 17abaea26623c6de809891f614394254afc40049 Mon Sep 17 00:00:00 2001
+From c6df679f67d74e6a086b9399846fe7d5172e1e54 Mon Sep 17 00:00:00 2001
 From: Srinivas Kandagatla <srinivas.kandagatla@linaro.org>
 Date: Thu, 4 Jul 2019 09:57:24 +0100
-Subject: [PATCH 3/3] ucm: Add: ucm files for DB845c analog audio
+Subject: [PATCH 03/10] ucm: Add: ucm files for DB845c analog audio
 
 Signed-off-by: Srinivas Kandagatla <srinivas.kandagatla@linaro.org>
 ---
@@ -12,7 +12,7 @@ Signed-off-by: Srinivas Kandagatla <srinivas.kandagatla@linaro.org>
  create mode 100644 src/conf/ucm/DB845c/HiFi
 
 diff --git a/src/conf/ucm/DB845c/DB845c.conf b/src/conf/ucm/DB845c/DB845c.conf
-index 49c688e..58b7ff4 100644
+index 49c688e5..58b7ff4e 100644
 --- a/src/conf/ucm/DB845c/DB845c.conf
 +++ b/src/conf/ucm/DB845c/DB845c.conf
 @@ -1,3 +1,8 @@
@@ -26,7 +26,7 @@ index 49c688e..58b7ff4 100644
  	Comment "HDMI output."
 diff --git a/src/conf/ucm/DB845c/HiFi b/src/conf/ucm/DB845c/HiFi
 new file mode 100644
-index 0000000..36df8c1
+index 00000000..36df8c1f
 --- /dev/null
 +++ b/src/conf/ucm/DB845c/HiFi
 @@ -0,0 +1,202 @@
@@ -233,7 +233,7 @@ index 0000000..36df8c1
 +	}
 +}
 diff --git a/src/conf/ucm/DB845c/Makefile.am b/src/conf/ucm/DB845c/Makefile.am
-index 34b28d8..f80ab88 100644
+index 34b28d86..f80ab889 100644
 --- a/src/conf/ucm/DB845c/Makefile.am
 +++ b/src/conf/ucm/DB845c/Makefile.am
 @@ -1,4 +1,4 @@
@@ -243,5 +243,5 @@ index 34b28d8..f80ab88 100644
 +ucm_DATA = DB845c.conf HDMI HiFi
  EXTRA_DIST = $(ucm_DATA)
 -- 
-2.20.1
+2.23.0
 

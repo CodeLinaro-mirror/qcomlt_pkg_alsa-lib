@@ -1,3 +1,9 @@
+alsa-lib (1.1.8-2+linaro1) unstable; urgency=medium
+
+  * Add more patches for DB845c audio
+
+ -- Aníbal Limón <anibal.limon@linaro.org>  Thu, 31 Oct 2019 12:48:03 -0600
+
 alsa-lib (1.1.8-2) unstable; urgency=medium
 
   * Get rid of old, unused patches.

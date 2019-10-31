@@ -1,7 +1,7 @@
-From 2d78bbed280e2fc945e4d6ebca0f797c7c19240a Mon Sep 17 00:00:00 2001
+From 294653f6c664ac20a9b96afc736c1aeca1ce079b Mon Sep 17 00:00:00 2001
 From: Srinivas Kandagatla <srinivas.kandagatla@linaro.org>
 Date: Wed, 17 Apr 2019 15:20:27 +0100
-Subject: [PATCH 2/3] ucm: Add: ucm files for DB845c HDMI audio
+Subject: [PATCH 02/10] ucm: Add: ucm files for DB845c HDMI audio
 
 Signed-off-by: Srinivas Kandagatla <srinivas.kandagatla@linaro.org>
 ---
@@ -16,7 +16,7 @@ Signed-off-by: Srinivas Kandagatla <srinivas.kandagatla@linaro.org>
  create mode 100644 src/conf/ucm/DB845c/Makefile.am
 
 diff --git a/configure.ac b/configure.ac
-index e9e1a36..382d7fb 100644
+index e9e1a369..382d7fb1 100644
 --- a/configure.ac
 +++ b/configure.ac
 @@ -748,6 +748,7 @@ AC_OUTPUT(Makefile doc/Makefile doc/pictures/Makefile doc/doxygen.cfg \
@@ -29,7 +29,7 @@ index e9e1a36..382d7fb 100644
  	  src/conf/ucm/gpd-win-pocket-rt5645/Makefile \
 diff --git a/src/conf/ucm/DB845c/DB845c.conf b/src/conf/ucm/DB845c/DB845c.conf
 new file mode 100644
-index 0000000..49c688e
+index 00000000..49c688e5
 --- /dev/null
 +++ b/src/conf/ucm/DB845c/DB845c.conf
 @@ -0,0 +1,4 @@
@@ -39,7 +39,7 @@ index 0000000..49c688e
 +}
 diff --git a/src/conf/ucm/DB845c/HDMI b/src/conf/ucm/DB845c/HDMI
 new file mode 100644
-index 0000000..fdac94e
+index 00000000..fdac94e5
 --- /dev/null
 +++ b/src/conf/ucm/DB845c/HDMI
 @@ -0,0 +1,37 @@
@@ -82,7 +82,7 @@ index 0000000..fdac94e
 +}
 diff --git a/src/conf/ucm/DB845c/Makefile.am b/src/conf/ucm/DB845c/Makefile.am
 new file mode 100644
-index 0000000..34b28d8
+index 00000000..34b28d86
 --- /dev/null
 +++ b/src/conf/ucm/DB845c/Makefile.am
 @@ -0,0 +1,4 @@
@@ -91,7 +91,7 @@ index 0000000..34b28d8
 +ucm_DATA = DB845c.conf HDMI
 +EXTRA_DIST = $(ucm_DATA)
 diff --git a/src/conf/ucm/Makefile.am b/src/conf/ucm/Makefile.am
-index e9f88ed..46d246e 100644
+index e9f88ed6..46d246ea 100644
 --- a/src/conf/ucm/Makefile.am
 +++ b/src/conf/ucm/Makefile.am
 @@ -32,6 +32,7 @@ cube-i1_TF-Defaultstring-CherryTrailCR \
@@ -103,5 +103,5 @@ index e9f88ed..46d246e 100644
  GoogleNyan \
  gpd-win-pocket-rt5645 \
 -- 
-2.20.1
+2.23.0
 
